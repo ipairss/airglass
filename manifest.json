@@ -1,0 +1,8 @@
+{
+	"name": "Airglass",
+	"description": "A whole new glass interface for Spotify on Windows: panels that bend light, animated lyrics, cover and video backgrounds, a mini player and a built-in plugin store.",
+	"preview": "assets/preview.jpg",
+	"main": "dist/airglass.js",
+	"readme": "README.md",
+	"tags": ["interface", "glass", "lyrics", "mini player"]
+}
